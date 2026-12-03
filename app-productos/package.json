@@ -1,0 +1,9 @@
+{
+  "name": "app-productos",
+  "version": "1.0.0",
+  "description": "Pruebas automatizadas con Selenium",
+  "main": "app.js",
+  "scripts": {
+    "test": "mocha tests/productos.test.js --timeout 30000 --reporter mochawesome --reporter-options reportFilename=reporte-selenium,quiet=true"
+  }
+}
